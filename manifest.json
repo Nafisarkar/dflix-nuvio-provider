@@ -1,0 +1,36 @@
+{
+  "id": "dflix",
+  "name": "DFlix BDIX",
+  "description": "Local BDIX media provider for dflix.live — movies & TV shows",
+  "version": "1.0.0",
+  "author": "Nafi",
+  "supportedTypes": ["movie", "tv"],
+  "filename": "providers/dflix.js",
+  "enabled": true,
+  "formats": ["mp4", "m3u8"],
+  "contentLanguage": ["en", "bn"],
+  "logo": "https://dflix.live/logo.png",
+  "userConfig": [
+    {
+      "key": "baseUrl",
+      "label": "Base URL",
+      "type": "text",
+      "default": "https://dflix.live",
+      "description": "Your DFlix BDIX server URL"
+    },
+    {
+      "key": "searchPath",
+      "label": "Search path",
+      "type": "text",
+      "default": "/search?q=",
+      "description": "Path appended to base URL when searching. dflix uses /search?q=QUERY"
+    },
+    {
+      "key": "userAgent",
+      "label": "User-Agent",
+      "type": "text",
+      "default": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+      "description": "HTTP User-Agent header sent with requests"
+    }
+  ]
+}
